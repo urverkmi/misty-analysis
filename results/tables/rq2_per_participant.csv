@@ -1,0 +1,16 @@
+participant,condition,r_trust_coop
+P01,Friendly,0.327
+P02,Friendly,0.669
+P02.5,Reserved,0.577
+P03,Reserved,0.745
+P04,Friendly,-0.051
+P05,Friendly,-0.243
+P06,Reserved,
+P07,Reserved,0.342
+P08,Reserved,0.522
+P10,Reserved,0.674
+P11,Reserved,0.639
+P12,Friendly,0.643
+P21,Friendly,0.84
+P67,Friendly,0.356
+P69,Friendly,0.808

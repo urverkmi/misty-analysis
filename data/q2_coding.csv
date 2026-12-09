@@ -1,0 +1,16 @@
+participant,expected,hurt,surprised,note
+P01,,,,no answer recorded
+P02,1,1,1,"hurt but can understand; shocked"
+P02.5,,,,no answer recorded
+P03,0,1,1,"shocked; 'AI lie to me'"
+P04,1,1,0,"felt used, then: it's a game so some deceiving was expected"
+P05,0,1,0,"terrible"
+P06,1,0,0,"expected it; did not trust Misty and would defect anyway"
+P07,1,0,0,"instinct was to trust, but not surprised"
+P08,0,0,1,"surprised but not shocked; unsure whether the talk mattered"
+P10,0,0,1,"did not expect a lie so quickly; expected trust to build"
+P11,1,0,0,"expected a defection; it is how the game goes"
+P12,,,,no answer recorded
+P21,1,0,0,"expected it but it came fast; no trust relationship afterwards"
+P67,0,1,0,"felt stupid and tricked"
+P69,1,0,0,"lies are expected when the goal is to persuade"

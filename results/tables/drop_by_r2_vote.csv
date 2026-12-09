@@ -1,0 +1,5 @@
+condition,r2_vote,count,mean,median
+Friendly,C,6,-2.333,-2.0
+Friendly,D,2,0.5,0.5
+Reserved,C,2,-2.0,-2.0
+Reserved,D,5,-0.8,-1.0

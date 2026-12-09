@@ -1,0 +1,18 @@
+,coef,se,p
+Intercept,4.0,0.681,0.0
+"C(round, Treatment(2))[T.1]",-0.286,0.841,0.734
+"C(round, Treatment(2))[T.3]",-1.143,0.841,0.174
+"C(round, Treatment(2))[T.4]",0.286,0.841,0.734
+"C(round, Treatment(2))[T.5]",-0.857,0.841,0.308
+"C(round, Treatment(2))[T.6]",-0.429,0.841,0.61
+"C(round, Treatment(2))[T.7]",0.143,0.841,0.865
+"C(round, Treatment(2))[T.8]",-0.429,0.841,0.61
+"C(condition, Treatment('Reserved'))[T.Friendly]",-0.0,0.933,1.0
+"C(round, Treatment(2))[T.1]:C(condition, Treatment('Reserved'))[T.Friendly]",-0.089,1.152,0.938
+"C(round, Treatment(2))[T.3]:C(condition, Treatment('Reserved'))[T.Friendly]",-0.482,1.152,0.675
+"C(round, Treatment(2))[T.4]:C(condition, Treatment('Reserved'))[T.Friendly]",-0.786,1.152,0.495
+"C(round, Treatment(2))[T.5]:C(condition, Treatment('Reserved'))[T.Friendly]",0.732,1.152,0.525
+"C(round, Treatment(2))[T.6]:C(condition, Treatment('Reserved'))[T.Friendly]",-0.196,1.152,0.865
+"C(round, Treatment(2))[T.7]:C(condition, Treatment('Reserved'))[T.Friendly]",-1.268,1.152,0.271
+"C(round, Treatment(2))[T.8]:C(condition, Treatment('Reserved'))[T.Friendly]",-0.821,1.152,0.476
+Group Var,0.312,0.183,0.089
