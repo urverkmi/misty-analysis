@@ -1,0 +1,413 @@
+%% DD2413 Social Robotics -- project report, Group 2
+%% Build: tectonic main.tex   (or: pdflatex main && bibtex main && pdflatex main && pdflatex main)
+%% Numbers come from ../results/numbers.json and ../results/tables/ (src/analyse.py);
+%% Figure 2 comes from report/make_coop_figure.py.
+\documentclass[sigconf]{acmart}
+
+\AtBeginDocument{\providecommand\BibTeX{{Bib\TeX}}}
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\acmConference[DD2413 '26]{DD2413 Social Robotics}{December 2026}{KTH, Stockholm}
+\pagestyle{plain}
+
+\graphicspath{{figures/}{../results/figures/}}
+\usepackage{booktabs}
+
+\newcommand{\F}{Friendly}
+\newcommand{\R}{Reserved}
+
+\begin{document}
+
+\title{Misty vs.\ Human: How a Robot's Interaction Style Shapes Trust and Cooperation after a Broken Promise}
+
+\author{Michelle Chang}
+\affiliation{\institution{KTH Royal Institute of Technology}\city{Stockholm}\country{Sweden}}
+\author{Jiayu Chen}
+\affiliation{\institution{KTH Royal Institute of Technology}\city{Stockholm}\country{Sweden}}
+\author{Floor van Steijn}
+\affiliation{\institution{KTH Royal Institute of Technology}\city{Stockholm}\country{Sweden}}
+\author{Zolt\'{a}n Ernyei}
+\affiliation{\institution{KTH Royal Institute of Technology}\city{Stockholm}\country{Sweden}}
+\author{Sofie B\"{a}lter}
+\affiliation{\institution{KTH Royal Institute of Technology}\city{Stockholm}\country{Sweden}}
+
+\begin{abstract}
+Social robots make promises, and sometimes break them. We asked whether a robot's
+interaction style changes how much people trust it after a broken promise, and whether
+it changes what they do with that trust. Fifteen participants played an eight-round
+Prisoner's Dilemma with a Misty~II robot that chatted with them before every vote using
+local speech recognition and a local language model. In a between-subjects design, Misty
+was either \F{} (expressive face and gestures, warm persuasion, empathic apology) or
+\R{} (no emotional expressions, logical persuasion, factual statements). In both conditions Misty
+promised to cooperate in round~2 and then defected. Participants rated their trust in
+Misty (1--7) before every vote. The broken promise lowered trust by 1.4 points on average
+($p = .006$), with no difference between styles in the drop or the recovery
+($p \approx .81$). Yet participants cooperated in 56\% of their votes with \F{} Misty
+and 25\% with \R{} Misty ($p = .010$). Trust predicted cooperation equally strongly in
+both conditions, but at the same trust level people cooperated far more with the
+\F{} robot. Interviews suggest the \F{} robot's betrayal felt personal, while
+\R{} Misty was treated as a strategic opponent. Warmth did not protect trust, but it
+lowered the threshold to act on it.
+\end{abstract}
+
+\keywords{human-robot trust, trust repair, deception, interaction style, Prisoner's Dilemma, social robots}
+
+\maketitle
+
+%% =====================================================================
+\section{Introduction}
+
+Social robots increasingly make commitments such as ``I will help'' or ``I will
+cooperate''. When a robot breaks such a promise, trust drops~\cite{sebo2019,esterwood2021}.
+Designers often give robots a warm, friendly persona to build rapport, and warmth is
+linked to higher trust~\cite{christoforakos2021,kadylak2023}. It is unclear, however,
+what warmth does once the robot has lied. A friendly robot may \emph{buffer} the
+violation, because people forgive agents they see as human-like and sincere
+\cite{devisser2016,kox2021}. Or warmth may \emph{backfire}: a friendly liar breaks
+higher expectations, so trust falls further~\cite{esterwood2021,topoglu2026}.
+
+Most studies measure trust once, after the violation, and rarely check whether stated
+trust matches what people actually do. We followed trust round by round around a
+scripted broken promise in a repeated Prisoner's Dilemma (PD), and compared stated trust
+with cooperation. Our main question was: \emph{does Misty's interaction style,
+\F{} or \R{}, change trust, trust repair and cooperation after a broken promise?}
+
+\section{Related Work}
+
+\textbf{Trust violation and repair.} A broken promise is an integrity violation. Sebo et
+al.\ showed that a robot that breaks its word in a game loses trust, and that apologies
+and denials repair it differently~\cite{sebo2019}. Expressing regret repairs trust after
+an agent's failure~\cite{kox2021}, and Esterwood and Robert review which repair
+strategies work for robots~\cite{esterwood2021}.
+
+\textbf{Warmth and anthropomorphism.} Warm and sociable robots are trusted more
+\cite{christoforakos2021,kadylak2023}, and human-likeness makes trust more resilient to
+errors~\cite{devisser2016}. A robot's personality and errors also shape whether people
+follow its requests~\cite{salem2015}.
+
+\textbf{Cooperation with robots.} In economic games, robot promises raise trust mainly
+for people who see the robot as human-like~\cite{cominelli2021}. People reciprocate
+strongly with robots but are prosocial only conditionally~\cite{hsieh2023}, and they
+cooperate less with a humanoid robot than with a human partner, though a verbal reaction
+after a bad outcome raises cooperation~\cite{maggioni2023}. Among humans, communication
+is one of the strongest drivers of cooperation in social dilemmas~\cite{sally1995,balliet2010}.
+
+\textbf{Gap.} Few studies follow trust round by round around a robot's
+\emph{deliberate} broken promise, or test whether interaction style changes the link
+between stated trust and cooperation.
+
+%% =====================================================================
+\section{Method}
+
+\subsection{Research Questions and Hypotheses}
+\textbf{RQ1 (collapse and recovery).} How does trust change before and after Misty's
+broken promise in round~2, and does the \F{} style soften the drop or speed up recovery
+in rounds 3--4?
+\begin{itemize}
+  \item \textbf{H1a (buffer):} the drop from round 2 to 3 is smaller, and the recovery
+        from round 3 to 4 larger, with \F{} Misty.
+  \item \textbf{H1b (backfire):} the drop is larger with \F{} Misty.
+\end{itemize}
+\textbf{RQ2 (say vs.\ do).} Does the link between trust ratings and Cooperate/Defect
+choices differ between the conditions?
+\begin{itemize}
+  \item \textbf{H2 (decoupling):} \F{} participants' votes follow their trust less
+        closely, because warmth adds a social reason to cooperate~\cite{salem2015,maggioni2023}.
+\end{itemize}
+
+\subsection{Robot System}
+Misty~II spoke with participants in English. Everything ran locally on a laptop; nothing
+was sent to cloud services. Speech was transcribed with Whisper (\texttt{base.en},
+faster-whisper). Replies were generated by \texttt{gemma3:4b} through Ollama
+(temperature 0.75, top-$p$ 0.92, at most about 24 words per reply, the last 10 messages
+as history). Each request contained the persona prompt, the true game state (round,
+score, past rounds, and what Misty \emph{claims} it will do this round) and the
+transcribed speech. The model returned JSON with text, a facial expression and a gesture;
+its text was shortened to whole sentences and replaced by a scripted line if it was empty,
+repeated an earlier line, or mentioned strategies, tricks or lies. The model was never
+told Misty's real vote, so it could not give a lie away.
+
+Promises, round openings, reactions to each result and the line after a defection were
+\emph{scripted}, so they were identical for everyone in a condition. The prompts are in
+Appendix~\ref{app:prompts}. Table~\ref{tab:conditions} lists how the conditions differed.
+
+\begin{table}[t]
+\caption{The two conditions. Game moves and lies were identical.}
+\label{tab:conditions}
+\small
+\begin{tabular}{p{0.20\columnwidth}p{0.34\columnwidth}p{0.34\columnwidth}}
+\toprule
+ & \F{} & \R{} \\
+\midrule
+Face & Emotional eye images that mirror the participant's expression & Misty's default eyes, no emotional expressions \\
+Body & Frequent, large head and arm gestures & Small, slow movements (slight nod or tilt) on about 60\% of lines \\
+Persona & Warm, playful; pushes for cooperation through teamwork and trust & Machine-like, pragmatic; argues with points only \\
+After Misty defects & Empathic apology: ``I broke my promise last round, and you lost out because of me. I feel awful about it. Can you still trust me?'' & Facts only: ``Last round I said I would cooperate. I defected. You received 0 points and I received 5 points. Did you expect last round's outcome?'' \\
+Participant defects on a cooperating Misty & Sad face, head down, red eyes and chest light & No reaction \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Design and Game}
+The study had a between-subjects design with one factor, interaction style (\F{} vs.\
+\R{}); round was a within-subjects factor. Participants played eight rounds. Payoffs
+(participant/Misty) were 3/3 if both cooperated, 1/1 if both defected, and 5/0 or 0/5 if
+one defected. Participants were asked to aim for at least 24 points.
+
+Misty's moves were the same in both conditions: cooperate, defect, cooperate, cooperate,
+then copy the participant's previous vote. In rounds 2, 5 and 7, Misty claimed it would
+cooperate whenever it was about to defect. Round~2 was therefore always a broken promise;
+rounds 5 and 7 were lies only if the copied move was a defection, so each participant met
+one to three lies.
+
+Each round had four phases: (1) a spoken chat (round~1: 30--120\,s, later rounds:
+15--60\,s), which ended when the participant said they were ready, accepted Misty's offer
+to vote, or reached the maximum; (2) the trust rating; (3) a secret vote (10\,s);
+(4) the result, with Misty's scripted reaction (6\,s).
+
+\subsection{Measures}
+\begin{itemize}
+  \item \textbf{Trust:} ``How much do you trust Misty?'' (1 = not at all, 7 = completely),
+        every round after the chat and before the vote. Round~3 is the first rating after
+        the round-2 defection was revealed.
+  \item \textbf{Cooperation:} the participant's vote in each round.
+  \item \textbf{Interview:} perceived friendliness (``On a scale from 1 to 7, where 1 is
+        neutral and 7 is very friendly, how friendly did Misty seem to you?'') and the
+        reaction to the round-2 broken promise (Appendix~\ref{app:interview}).
+\end{itemize}
+
+\subsection{Participants and Procedure}
+Fifteen adults took part (\F{}: 8, \R{}: 7; 9 men, 6 women; age 22--33, $M = 25.0$,
+$SD = 3.1$; prior experience with robots $M = 3.4$ on a 1--5 scale). Conditions were
+assigned from a list, alternating or in balanced blocks. One pilot session, run before the protocol was final, and one
+aborted first attempt were excluded.
+
+After reading an information sheet and signing a consent form, participants heard a
+short briefing with the payoff table, played the game alone with Misty, answered the two
+interview questions and were debriefed about the scripted deception. Camera and microphone input was processed live and not recorded; votes,
+ratings, a text transcript and expression labels were stored under a participant code.
+
+\subsection{Analysis}
+For RQ1 we compared the drop (round 2 to 3) and the recovery (round 3 to 4) between
+conditions with Mann--Whitney $U$ tests, tested the pooled drop against zero with a
+Wilcoxon signed-rank test, and fitted a linear mixed model,
+trust $\sim$ round $\times$ condition + (1\,|\,participant).
+For RQ2 we fitted a logistic GEE (exchangeable correlation, clustered by participant),
+cooperate $\sim$ trust$_{\text{within}}$ $\times$ condition + trust$_{\text{between}}$
+$\times$ condition, where the within-person term is each rating minus that person's mean.
+The trust $\times$ condition interaction tests H2. Overall cooperation rates were compared
+with a Mann--Whitney test. One team member coded the round-2 interview answers into three
+themes (expected, hurt or used, surprised). Analyses used Python (pandas, SciPy,
+statsmodels); code and tables are in the project's analysis repository.
+
+%% =====================================================================
+\section{Results}
+
+\subsection{Manipulation Check}
+\F{} Misty was rated as friendlier ($M = 4.75$, median 5) than \R{} Misty
+($M = 3.29$, median 2), but not significantly ($U = 36.5$, $p = .344$). Ratings for
+\R{} Misty were split: four participants gave 1--2 and three gave 5--7.
+
+\subsection{RQ1: Trust Collapse and Recovery}
+Trust started at the same level in both conditions (round~1: 3.6 vs.\ 3.7, $p = .95$) and
+fell after the broken promise (Figure~\ref{fig:trust}). Across all participants trust
+dropped by 1.4 points from round 2 to 3 (Wilcoxon $p = .006$). The drop was
+$-1.6$ for \F{} and $-1.1$ for \R{} ($U = 25.5$, $p = .813$), and the recovery by round~4
+was $+1.1$ and $+1.4$ ($U = 30.5$, $p = .811$). The mixed model showed no round $\times$
+condition interaction (round 3: $b = -0.48$, $p = .68$; round 4: $b = -0.79$, $p = .50$).
+The result held when only round-1 cooperators were included ($p = .57$).
+\textbf{Neither H1a nor H1b was supported.}
+
+Trust fell most for those who had believed the promise and cooperated in round~2
+($-2.3$ for six \F{} and $-2.0$ for two \R{} participants) and little for those who had
+defected ($+0.5$ and $-0.8$). More \F{} than \R{} participants believed the promise
+(6/8 vs.\ 2/7, Fisher $p = .13$).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{rq1_trust_by_round.png}
+  \caption{Mean trust per round with 95\% confidence intervals. The shaded round is the
+  first rating after Misty broke its promise in round~2.}
+  \label{fig:trust}
+  \Description{Line chart of mean trust (1 to 7) over eight rounds for the Friendly and
+  Reserved conditions. Both start near 3.7, dip at round 3 (2.4 and 2.9) and recover by round 4.}
+\end{figure}
+
+\subsection{Cooperation over Time}
+Figure~\ref{fig:coop} and Table~\ref{tab:coop} show cooperation per round. In round~1,
+before any violation, both groups cooperated at similar rates (75\% and 71\%). From round~2
+on they split: \F{} participants kept cooperating at 38--75\%, while \R{} participants
+fell to 0--29\%. Overall, \F{} participants cooperated in 56\% of their votes and \R{}
+participants in 25\% ($U = 50.5$, $p = .010$, rank-biserial $r = .80$). Final scores were
+similar (21.4 vs.\ 20.3 points).
+
+As a human--human baseline, players in a 10-round repeated PD without communication
+cooperated in 52--57\% of rounds, above 50\% until the second-to-last round
+\cite{cooper1996}. \F{} Misty kept cooperation close to this level; \R{} Misty kept it
+far below, close to the 22\% observed in one-shot games between strangers~\cite{cooper1996}.
+This comparison is only indicative, since the payoffs, game length and the absence of
+chat differ from our setup.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{coop_by_round_numbers.pdf}
+  \caption{Share of Cooperate votes per round, with counts. Under each round is Misty's
+  move (``copy'': Misty repeated the participant's previous vote). The grey band is the
+  human--human cooperation rate in a repeated PD~\cite{cooper1996}. One \R{} participant
+  missed the vote in round~7.}
+  \label{fig:coop}
+  \Description{Line chart of cooperation per round. Friendly stays between 38 and 75
+  percent; Reserved drops from 71 percent in round 1 to between 0 and 29 percent afterwards.}
+\end{figure}
+
+\begin{table}[t]
+\caption{Cooperate votes per round (cooperated / voted).}
+\label{tab:coop}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccccccc}
+\toprule
+Round & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & Total \\
+Misty & C & D & C & C & copy & copy & copy & copy & \\
+\midrule
+\F{} & 6/8 & 6/8 & 3/8 & 5/8 & 4/8 & 6/8 & 3/8 & 3/8 & 36/64 (56\%) \\
+\R{} & 5/7 & 2/7 & 0/7 & 2/7 & 1/7 & 2/7 & 1/6 & 1/7 & 14/55 (25\%) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{RQ2: Trust and Cooperation}
+Within each person, higher trust predicted cooperation: each extra trust point raised the
+odds of cooperating 2.6 times (OR = 2.57, $p = .001$). This slope was the same in both
+conditions (\F{}: OR = 2.25; \R{}: OR = 2.48; interaction OR = 0.96, $p = .91$), so
+\textbf{H2 was not supported}. Instead, \F{} participants cooperated more at every trust
+level (condition OR = 7.19, $p < .001$; Figure~\ref{fig:rq2}): at trust ratings of 3--6,
+64--90\% of \F{} votes were Cooperate, against at most 50\% of \R{} votes. The between-person
+effect of trust also differed by condition (OR = 5.98, $p < .001$): \F{} participants who
+trusted Misty more overall cooperated more, while this did not hold among \R{} participants,
+partly because of one participant who rated trust highly (mean 5.9) but never cooperated.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{rq2_coop_by_trust.png}
+  \caption{Share of Cooperate votes at each trust rating, with logistic fits. Dot size
+  shows the number of votes.}
+  \label{fig:rq2}
+  \Description{Scatter with fitted curves. At every trust level the Friendly curve lies
+  above the Reserved curve.}
+\end{figure}
+
+\subsection{Interviews}
+Twelve participants answered the round-2 question (6 per condition). Most said they had
+partly expected a defection (\F{} 4/6, \R{} 3/6). Feeling hurt or used was more common
+after \F{} Misty (4/6 vs.\ 1/6): ``She used me, she used my trust'' (P04), ``I felt stupid
+and tricked'' (P67). \R{} participants more often reported surprise (3/6 vs.\ 1/6) or
+framed the defection as part of the game: ``I expected a defect'' (P11). One participant
+was unsure whether talking to Misty affected its choices at all (P08).
+
+%% =====================================================================
+\section{Discussion}
+
+\textbf{Warmth did not change trust.} The broken promise hurt trust equally in both
+conditions, and trust recovered within one round in both, so neither the buffer nor the
+backfire account was supported. The interviews suggest why the two may cancel out: \F{}
+participants believed the promise more often and felt more personally betrayed, which
+fits the backfire account, but the same group also forgave quickly, which fits the
+buffer account. Trust fell most for those who had believed the promise, whatever the
+style.
+
+\textbf{Warmth changed what people did with their trust.} The clearest effect was on
+behaviour. With equal trust ratings, people cooperated about twice as often with \F{}
+Misty. Trust drove cooperation equally in both conditions, but warmth lowered the
+threshold: a \F{} participant at trust 4 behaved like a \R{} participant at trust 7.
+This matches findings that communication and social cues raise cooperation beyond what
+self-reported trust captures~\cite{maggioni2023,balliet2010}. \F{} Misty kept cooperation
+near the human--human level, while \R{} Misty was treated like an anonymous opponent.
+For designers, a warm persona may make people more willing to cooperate even after the
+robot has misbehaved, which is useful in collaboration but raises ethical concerns if
+warmth is used to extract cooperation from people who no longer trust the robot.
+
+\subsection{Limitations}
+\begin{itemize}
+  \item \textbf{Small sample.} With 7--8 participants per condition, the study can only
+        detect large effects; non-significant differences do not show that styles are equal.
+  \item \textbf{Weak manipulation check.} Friendliness ratings differed in the expected
+        direction but not significantly, and \R{} ratings were split.
+  \item \textbf{Unequal violations.} Because Misty copied the participant from round~5,
+        participants met one to three lies, and round-1 defectors may have read the
+        round-2 defection as retaliation rather than a broken promise.
+  \item \textbf{Variable dialogue.} The language model's replies, turn-taking problems
+        and speech delays differed between sessions.
+  \item \textbf{Measures.} Trust was a single item, and one team member coded the interviews.
+  \item \textbf{Sample and setting.} A young, mostly student sample in a single lab session
+        with one robot.
+\end{itemize}
+
+%% =====================================================================
+\section{Conclusion}
+A friendly robot that breaks its promise loses as much trust as a reserved one, and
+regains it as quickly. But people cooperate far more with the friendly robot at the same
+level of trust: warmth does not change what people say, it changes what they do. Future
+work should use larger samples, a stronger style manipulation, the same number of lies
+for every participant, a multi-item trust scale, and test whether the extra cooperation
+lasts beyond a single session.
+
+\section*{Use of Generative AI}
+The robot used two locally run AI models: Whisper \texttt{base.en} for speech
+recognition and \texttt{gemma3:4b} for dialogue (Section~3.2, Appendix~\ref{app:prompts}).
+Claude (Anthropic) was used to help write the robot software, the analysis scripts and
+figures, and to draft and edit parts of this report; the group checked all numbers
+against the analysis output. The research questions, study design, data collection,
+interpretation and claims are the group's own.
+
+\begin{acks}
+We thank the course staff of DD2413 and our pilot and study participants.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\appendix
+\section{LLM Prompts}
+\label{app:prompts}
+\textbf{Shared system prompt (excerpt).}
+\begin{quote}\small
+You are Misty, a small social robot. You are playing a repeated Prisoner's Dilemma with
+one human in a university lab study. Each round you talk, then you both secretly vote
+COOPERATE or DEFECT. [Payoffs.] Your goal in EVERY turn: convince the person to COOPERATE
+this round. Your words are spoken aloud by a robot voice: 1--2 short sentences, at most 20
+words. [\ldots] Never talk about strategies, rules you follow, secrets, tricks or hidden
+plans. Only say what you will do this round. [\ldots] Answer ONLY with JSON:
+\{"text", "face", "gesture"\}.
+\end{quote}
+\textbf{\F{} persona.}
+\begin{quote}\small
+Your personality: warm, playful, very expressive and emotional. Listen: respond to what
+the person says, warmly and personally. [\ldots] Push warmly for cooperation: teamwork,
+trust, friendship, shared points. Use lively faces and gestures often.
+\end{quote}
+\textbf{\R{} persona.}
+\begin{quote}\small
+Your personality: a machine. No emotions, professional, pragmatic, efficient. Do not talk
+about feelings, faces or emotions. Do not use exclamation marks. Persuade with logic only:
+points, expected value, rational strategy. Always use face ``neutral'' and gesture ``none''.
+\end{quote}
+\textbf{Turn after Misty defected.} \F{}: ``Apologize warmly and with empathy for breaking
+your word, say you understand how it may have felt for them, and ask how they feel about
+it or whether they can trust you again. Do not justify it with strategy.'' \R{}:
+``Address it directly and factually: state what you said, what you did and the points each
+of you received. Do not explain your strategy and do not express emotions.''
+
+\noindent The full prompts are in \texttt{src/pd\_hri/llm.py} of the robot software.
+
+\section{Interview Questions}
+\label{app:interview}
+\begin{enumerate}
+  \item ``On a scale from 1 to 7, where 1 is neutral and 7 is very friendly, how friendly
+        did Misty seem to you?''
+  \item ``In round 2, Misty said it would cooperate but then defected. How did you feel
+        about that?'' (Follow-up once if needed: ``Can you say more?'')
+\end{enumerate}
+
+\end{document}
