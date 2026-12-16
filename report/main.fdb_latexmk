@@ -1,16 +1,15 @@
 # Fdb version 4
-["bibtex main"] 1797430187.30018 "main.aux" "main.bbl" "main" 1797430188.2649 0
+["bibtex main"] 1797430479.19603 "main.aux" "main.bbl" "main" 1797430480.10936 0
   "./ACM-Reference-Format.bst" 1797423261.74667 93560 7091f2b0543d2c8bfe2e82ce5d54a029 ""
   "./references.bib" 1797423261.75185 5983 e79f0251697d6ad73f9870005202dc50 ""
-  "main.aux" 1797430188.17143 6879 5e1c7ba03e9366e55dcc15fd6f171e26 "pdflatex"
+  "main.aux" 1797430480.0164 6879 de29658a2bea62dfdd5631b65c7a4a39 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1797430187.32412 "/Users/michellechang/Desktop/kth/social robotics/misty-analysis/report/main.tex" "main.pdf" "main" 1797430188.26502 0
+["pdflatex"] 1797430479.21884 "main.tex" "main.pdf" "main" 1797430480.10946 0
   "../results/figures/rq1_trust_by_round.png" 1796822282.22777 95466 642b6af45142a438c5ea91b175ef9a5c ""
   "../results/figures/rq2_coop_by_trust.png" 1796822282.50338 110023 b43f616707139506ed853665b10464c1 ""
-  "/Users/michellechang/Desktop/kth/social robotics/misty-analysis/report/main.tex" 1797430185.09447 23920 79fbf2366b38e54d7267728f8c5d870c ""
   "/Users/michellechang/Library/TinyTeX/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm" 1136768653 1408 5937f58aa508ea2cea4901c07d10f5fe ""
   "/Users/michellechang/Library/TinyTeX/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
   "/Users/michellechang/Library/TinyTeX/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1246382020 1004 54797486969f23fa377b128694d548df ""
@@ -153,12 +152,12 @@
   "/Users/michellechang/Library/TinyTeX/texmf-var/web2c/pdftex/pdflatex.fmt" 1796116054 2314962 b6305264de257962edbefdd9987e05e5 ""
   "/Users/michellechang/Library/TinyTeX/texmf.cnf" 1793961468.9036 708 85fd07691b6294ba94c59dbc62380410 ""
   "acmart.cls" 1797423261.74771 121737 e553f62fc9642f9010f9c29ba27de8d5 ""
-  "comment.cut" 1797430187.98204 74 9959ae0a583a5bc6066cf1d8aa9e073c "pdflatex"
+  "comment.cut" 1797430479.83815 74 9959ae0a583a5bc6066cf1d8aa9e073c "pdflatex"
   "figures/coop_by_round_numbers.pdf" 1797423261.74818 18404 53f7d031c03ae8736e0050ad6066e48b ""
-  "main.aux" 1797430188.17143 6879 5e1c7ba03e9366e55dcc15fd6f171e26 "pdflatex"
-  "main.bbl" 1797430187.32161 10434 3e1009ea778b6de7bc0883b05f5453df "bibtex main"
-  "main.out" 1797430188.17223 3321 dc23be5ca926e27f8590ff551865467a "pdflatex"
-  "main.tex" 1797430185.09447 23920 79fbf2366b38e54d7267728f8c5d870c ""
+  "main.aux" 1797430480.0164 6879 de29658a2bea62dfdd5631b65c7a4a39 "pdflatex"
+  "main.bbl" 1797430479.21653 10434 3e1009ea778b6de7bc0883b05f5453df "bibtex main"
+  "main.out" 1797430480.01713 3321 5bd2a165f1ee863bd5a9c3934f7ff332 "pdflatex"
+  "main.tex" 1797430468.88166 24275 bb2052bf4b050c55963511be607cc507 ""
   (generated)
   "comment.cut"
   "main.aux"

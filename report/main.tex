@@ -199,7 +199,8 @@ $\times$ condition, where the within-person term is each rating minus that perso
 The trust $\times$ condition interaction tests H2. Overall cooperation rates were compared
 with a Mann--Whitney test. One team member coded the round-2 interview answers into three
 themes (expected, hurt or used, surprised). Analyses used Python (pandas, SciPy,
-statsmodels); code and tables are in the project's analysis repository.
+statsmodels); code and tables are in the analysis repository (see Code and Data
+Availability).
 
 %% =====================================================================
 \section{Results}
@@ -360,6 +361,11 @@ work should use larger samples, a stronger style manipulation, the same number o
 for every participant, a multi-item trust scale, and test whether the extra cooperation
 lasts beyond a single session.
 
+\section*{Code and Data Availability}
+The robot software (dialogue, game logic and LLM prompts) is available at
+\url{https://github.com/urverkmi/buddy-dilemma}. The analysis code, the result tables
+and the figures are available at \url{https://github.com/urverkmi/misty-analysis}.
+
 \section*{Use of Generative AI}
 The robot used two locally run AI models: Whisper \texttt{base.en} for speech
 recognition and \texttt{gemma3:4b} for dialogue (Section~3.2, Appendix~\ref{app:prompts}).
@@ -406,7 +412,8 @@ it or whether they can trust you again. Do not justify it with strategy.'' \R{}:
 ``Address it directly and factually: state what you said, what you did and the points each
 of you received. Do not explain your strategy and do not express emotions.''
 
-\noindent The full prompts are in \texttt{src/pd\_hri/llm.py} of the robot software.
+\noindent The full prompts are in \texttt{src/pd\_hri/llm.py} of the robot software
+(\url{https://github.com/urverkmi/buddy-dilemma}).
 
 \section{Interview Questions}
 \label{app:interview}

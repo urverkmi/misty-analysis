@@ -2,7 +2,7 @@ PWD /Users/michellechang/Desktop/kth/social robotics/misty-analysis/report
 INPUT /Users/michellechang/Library/TinyTeX/texmf.cnf
 INPUT /Users/michellechang/Library/TinyTeX/texmf-dist/web2c/texmf.cnf
 INPUT /Users/michellechang/Library/TinyTeX/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /Users/michellechang/Desktop/kth/social robotics/misty-analysis/report/main.tex
+INPUT main.tex
 OUTPUT main.log
 INPUT ./acmart.cls
 INPUT acmart.cls
