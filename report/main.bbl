@@ -1,0 +1,163 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{14}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Balliet(2010)]%
+        {balliet2010}
+\bibfield{author}{\bibinfo{person}{Daniel Balliet}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Communication and Cooperation in Social Dilemmas: A Meta-Analytic Review}.
+\newblock \bibinfo{journal}{\emph{Journal of Conflict Resolution}} \bibinfo{volume}{54}, \bibinfo{number}{1} (\bibinfo{year}{2010}), \bibinfo{pages}{39--57}.
+\newblock
+\href{https://doi.org/10.1177/0022002709352443}{doi:\nolinkurl{10.1177/0022002709352443}}
+
+
+\bibitem[Christoforakos et~al\mbox{.}(2021)]%
+        {christoforakos2021}
+\bibfield{author}{\bibinfo{person}{Lara Christoforakos}, \bibinfo{person}{Alessio Gallucci}, \bibinfo{person}{Tinatini Surmava-Gro{\ss}e}, \bibinfo{person}{Daniel Ullrich}, {and} \bibinfo{person}{Sarah Diefenbach}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Can Robots Earn Our Trust the Same Way Humans Do? {A} Systematic Exploration of Competence, Warmth, and Anthropomorphism as Determinants of Trust Development in {HRI}}.
+\newblock \bibinfo{journal}{\emph{Frontiers in Robotics and AI}}  \bibinfo{volume}{8} (\bibinfo{year}{2021}), \bibinfo{pages}{640444}.
+\newblock
+\href{https://doi.org/10.3389/frobt.2021.640444}{doi:\nolinkurl{10.3389/frobt.2021.640444}}
+
+
+\bibitem[Cominelli et~al\mbox{.}(2021)]%
+        {cominelli2021}
+\bibfield{author}{\bibinfo{person}{Lorenzo Cominelli}, \bibinfo{person}{Francesco Feri}, \bibinfo{person}{Roberto Garofalo}, \bibinfo{person}{Caterina Giannetti}, \bibinfo{person}{Miguel~A. Mel{\'e}ndez-Jim{\'e}nez}, \bibinfo{person}{Alberto Greco}, \bibinfo{person}{Mimma Nardelli}, \bibinfo{person}{Enzo~Pasquale Scilingo}, {and} \bibinfo{person}{Oliver Kirchkamp}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Promises and Trust in Human--Robot Interaction}.
+\newblock \bibinfo{journal}{\emph{Scientific Reports}}  \bibinfo{volume}{11} (\bibinfo{year}{2021}), \bibinfo{pages}{9687}.
+\newblock
+\href{https://doi.org/10.1038/s41598-021-88622-9}{doi:\nolinkurl{10.1038/s41598-021-88622-9}}
+
+
+\bibitem[Cooper et~al\mbox{.}(1996)]%
+        {cooper1996}
+\bibfield{author}{\bibinfo{person}{Russell Cooper}, \bibinfo{person}{Douglas~V. DeJong}, \bibinfo{person}{Robert Forsythe}, {and} \bibinfo{person}{Thomas~W. Ross}.} \bibinfo{year}{1996}\natexlab{}.
+\newblock \showarticletitle{Cooperation without Reputation: Experimental Evidence from Prisoner's Dilemma Games}.
+\newblock \bibinfo{journal}{\emph{Games and Economic Behavior}} \bibinfo{volume}{12}, \bibinfo{number}{2} (\bibinfo{year}{1996}), \bibinfo{pages}{187--218}.
+\newblock
+\href{https://doi.org/10.1006/game.1996.0013}{doi:\nolinkurl{10.1006/game.1996.0013}}
+
+
+\bibitem[de~Visser et~al\mbox{.}(2016)]%
+        {devisser2016}
+\bibfield{author}{\bibinfo{person}{Ewart~J. de Visser}, \bibinfo{person}{Samuel~S. Monfort}, \bibinfo{person}{Ryan McKendrick}, \bibinfo{person}{Melissa A.~B. Smith}, \bibinfo{person}{Patrick~E. McKnight}, \bibinfo{person}{Frank Krueger}, {and} \bibinfo{person}{Raja Parasuraman}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Almost Human: Anthropomorphism Increases Trust Resilience in Cognitive Agents}.
+\newblock \bibinfo{journal}{\emph{Journal of Experimental Psychology: Applied}} \bibinfo{volume}{22}, \bibinfo{number}{3} (\bibinfo{year}{2016}), \bibinfo{pages}{331--349}.
+\newblock
+\href{https://doi.org/10.1037/xap0000092}{doi:\nolinkurl{10.1037/xap0000092}}
+
+
+\bibitem[Esterwood and Robert(2021)]%
+        {esterwood2021}
+\bibfield{author}{\bibinfo{person}{Connor Esterwood} {and} \bibinfo{person}{Lionel~P. Robert}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Do You Still Trust Me? {H}uman-Robot Trust Repair Strategies}. In \bibinfo{booktitle}{\emph{2021 30th IEEE International Conference on Robot \& Human Interactive Communication (RO-MAN)}}. \bibinfo{publisher}{IEEE}, \bibinfo{pages}{183--188}.
+\newblock
+
+
+\bibitem[Hsieh et~al\mbox{.}(2023)]%
+        {hsieh2023}
+\bibfield{author}{\bibinfo{person}{Te-Yi Hsieh}, \bibinfo{person}{Bishakha Chaudhury}, {and} \bibinfo{person}{Emily~S. Cross}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Human--Robot Cooperation in Economic Games: People Show Strong Reciprocity but Conditional Prosociality Toward Robots}.
+\newblock \bibinfo{journal}{\emph{International Journal of Social Robotics}}  \bibinfo{volume}{15} (\bibinfo{year}{2023}), \bibinfo{pages}{791--805}.
+\newblock
+\href{https://doi.org/10.1007/s12369-023-00981-7}{doi:\nolinkurl{10.1007/s12369-023-00981-7}}
+
+
+\bibitem[Kadylak et~al\mbox{.}(2023)]%
+        {kadylak2023}
+\bibfield{author}{\bibinfo{person}{Travis Kadylak}, \bibinfo{person}{Megan~A. Bayles}, {and} \bibinfo{person}{Wendy~A. Rogers}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Are Friendly Robots Trusted More? {A}n Analysis of Robot Sociability and Trust}.
+\newblock \bibinfo{journal}{\emph{Robotics}} \bibinfo{volume}{12}, \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{162}.
+\newblock
+\href{https://doi.org/10.3390/robotics12060162}{doi:\nolinkurl{10.3390/robotics12060162}}
+
+
+\bibitem[Kox et~al\mbox{.}(2021)]%
+        {kox2021}
+\bibfield{author}{\bibinfo{person}{Esther~S. Kox}, \bibinfo{person}{Jos{\'e}~H. Kerstholt}, \bibinfo{person}{Tom~F. Hueting}, {and} \bibinfo{person}{Peter~W. de Vries}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Trust Repair in Human-Agent Teams: The Effectiveness of Explanations and Expressing Regret}.
+\newblock \bibinfo{journal}{\emph{Autonomous Agents and Multi-Agent Systems}}  \bibinfo{volume}{35} (\bibinfo{year}{2021}), \bibinfo{pages}{30}.
+\newblock
+\href{https://doi.org/10.1007/s10458-021-09515-9}{doi:\nolinkurl{10.1007/s10458-021-09515-9}}
+
+
+\bibitem[Maggioni and Rossignoli(2023)]%
+        {maggioni2023}
+\bibfield{author}{\bibinfo{person}{Mario~A. Maggioni} {and} \bibinfo{person}{Domenico Rossignoli}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{If It Looks like a Human and Speaks like a Human ... {C}ommunication and Cooperation in Strategic Human--Robot Interactions}.
+\newblock \bibinfo{journal}{\emph{Journal of Behavioral and Experimental Economics}}  \bibinfo{volume}{104} (\bibinfo{year}{2023}), \bibinfo{pages}{102011}.
+\newblock
+\href{https://doi.org/10.1016/j.socec.2023.102011}{doi:\nolinkurl{10.1016/j.socec.2023.102011}}
+
+
+\bibitem[Salem et~al\mbox{.}(2015)]%
+        {salem2015}
+\bibfield{author}{\bibinfo{person}{Maha Salem}, \bibinfo{person}{Gabriella Lakatos}, \bibinfo{person}{Farshid Amirabdollahian}, {and} \bibinfo{person}{Kerstin Dautenhahn}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Would You Trust a (Faulty) Robot? {E}ffects of Error, Task Type and Personality on Human-Robot Cooperation and Trust}. In \bibinfo{booktitle}{\emph{Proceedings of the Tenth Annual ACM/IEEE International Conference on Human-Robot Interaction (HRI)}}. \bibinfo{pages}{141--148}.
+\newblock
+\href{https://doi.org/10.1145/2696454.2696497}{doi:\nolinkurl{10.1145/2696454.2696497}}
+
+
+\bibitem[Sally(1995)]%
+        {sally1995}
+\bibfield{author}{\bibinfo{person}{David Sally}.} \bibinfo{year}{1995}\natexlab{}.
+\newblock \showarticletitle{Conversation and Cooperation in Social Dilemmas: A Meta-Analysis of Experiments from 1958 to 1992}.
+\newblock \bibinfo{journal}{\emph{Rationality and Society}} \bibinfo{volume}{7}, \bibinfo{number}{1} (\bibinfo{year}{1995}), \bibinfo{pages}{58--92}.
+\newblock
+\href{https://doi.org/10.1177/1043463195007001004}{doi:\nolinkurl{10.1177/1043463195007001004}}
+
+
+\bibitem[Sebo et~al\mbox{.}(2019)]%
+        {sebo2019}
+\bibfield{author}{\bibinfo{person}{Sarah~Strohkorb Sebo}, \bibinfo{person}{Priyanka Krishnamurthi}, {and} \bibinfo{person}{Brian Scassellati}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{``{I} Don't Believe You'': Investigating the Effects of Robot Trust Violation and Repair}. In \bibinfo{booktitle}{\emph{Proceedings of the 14th ACM/IEEE International Conference on Human-Robot Interaction (HRI)}}.
+\newblock
+\urldef\tempurl%
+\url{https://hri.cs.uchicago.edu/publications/HRI_2019_Sebo_I_dont_believe_you.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Topoglu et~al\mbox{.}(2026)]%
+        {topoglu2026}
+\bibfield{author}{\bibinfo{person}{Yigit Topoglu}, \bibinfo{person}{S. Joshi}, \bibinfo{person}{N. Rothstein}, \bibinfo{person}{A.~A. Franke}, \bibinfo{person}{X. Li}, \bibinfo{person}{Jonathan Gratch}, \bibinfo{person}{Frank Krueger}, \bibinfo{person}{Ewart~J. de Visser}, {and} \bibinfo{person}{Hasan Ayaz}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Multilevel Dynamics of the Brain, Hormones, Mind, and Behavior in Social Human-Robot Interaction}.
+\newblock \bibinfo{journal}{\emph{Science Robotics}} (\bibinfo{year}{2026}).
+\newblock
+
+
+\end{thebibliography}
